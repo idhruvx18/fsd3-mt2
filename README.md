@@ -30,3 +30,8 @@ Needs Node 18+ and MongoDB (local or Atlas).
 1. Create a MongoDB Atlas cluster and allow Render to connect (Network Access).
 2. **Web Service** (backend): Root Directory `backend`, Build `npm install`, Start `npm start`, env `MONGO_URI`.
 3. **Static Site** (frontend): Root Directory `frontend`, Build `npm install && npm run build`, Publish `dist`, env `VITE_API_URL=https://<backend-name>.onrender.com/api`.
+
+## Project Links
+- GitHub: https://github.com/idhruvx18/fsd3-mt2
+- Frontend (live): https://fsd3-mt2-frontend-f9g9.onrender.com
+- Backend API (live): https://fsd3-mt2-w4qu.onrender.com
